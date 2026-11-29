@@ -1,4 +1,5 @@
-lcps-tools ============
+lcps-tools 
+=============
 Tools to unpack and repack data files for Lethal Crisis Proto Sphere.
 
 This game uses the [AIMS 2D game engine](http://aims.dna-softwares.com/?page_id=14 "(Japanese)"), which in turn makes heavy use of the (now defunct) D3D library [Luna](http://web.archive.org/web/20060425214438/http://luna.sumomo.ne.jp/ "(Japanese)"). A few of the utilities included in both the AIMS SDK as well as the `bin/` directory of this repository come from the Luna library, specifically `LLZSS.exe` and `LPACK.exe`.
